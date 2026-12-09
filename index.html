@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- style.css -->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <h5>Hello, I'm</h5>
+
+                <h1 class="display-4 fw-bold">
+                    Godwin <span>Franco</span>
+                </h1>
+
+                <h3>Python Full Stack Developer</h3>
+
+                <p class="mt-3">
+                    I build responsive websites and powerful
+                    backend applications using Python and Django.
+                </p>
+
+                <a href="#projects" class="btn btn-info mt-3">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light mt-3">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="col-md-6 text-center mt-5 mt-md-0">
+                <img src="./images/godwin.png"
+                    class="profile-img" alt="Profile">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="section-padding" id="about">
+    <div class="container ">
+
+        <h2 class="text-center fw-bold mb-5">About Me</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center">
+
+                <p>
+                    I am a passionate Python Full Stack Developer.
+                    I enjoy learning new technologies and creating
+                    useful web applications.
+                </p>
+
+                <p>
+                    My goal is to become a skilled developer
+                    and build real-world projects.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="section-padding bg-white" id="skills">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">My Skills</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-3 col-6 bg-warning">
+                <div class="card skill-card text-center p-4 shadow-sm">
+                    <h5>Python</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 bg-warning">
+                <div class="card skill-card text-center p-4 shadow-sm">
+                    <h5>Django</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 bg-warning">
+                <div class="card skill-card text-center p-4 shadow-sm">
+                    <h5>HTML & CSS</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6 bg-warning">
+                <div class="card skill-card text-center p-4 shadow-sm">
+                    <h5>Bootstrap</h5>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="section-padding" id="projects">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">My Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card project-card shadow-sm h-100">
+                    <div class="card-body">
+                        <h4>LMS</h4>
+                        <p>
+                            An Learning management system application 
+                        </p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card shadow-sm h-100">
+                    <div class="card-body">
+                        <h4>SpendWise</h4>
+                        <p>
+                            A personal expense management
+                            application using Django REST Framework.
+                        </p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card shadow-sm h-100">
+                    <div class="card-body">
+                        <h4>codepilot</h4>
+                        <p>
+                            An student and teacher exam management application
+                        </p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="section-padding bg-white" id="contact">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">Contact Me</h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6">
+
+                <form>
+                    <input type="text" class="form-control mb-3"
+                        placeholder="Your Name">
+
+                    <input type="email" class="form-control mb-3"
+                        placeholder="Your Email">
+
+                    <textarea class="form-control mb-3"
+                        rows="4" placeholder="Your Message"></textarea>
+
+                    <button type="button" class="btn btn-primary w-100">
+                        Send Message
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center py-4">
+    <p class="mb-0">
+        © 2026 Godwin Franco | All Rights Reserved
+    </p>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #14213d;
+}
+
+.hero {
+    background-color: #14213d;
+    color: white;
+    padding: 100px 0;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00d4ff;
+}
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.skill-card {
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card {
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+}
